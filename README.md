@@ -1,3 +1,17 @@
+# EfootLatam
+
+> **Este repositorio no es el oficial de efootxi.** Es un fork comunitario creado por @lautaroandres375-code para reunir competencias, programas de entrenamiento y jugadores de Latinoamérica dentro de efootxi.
+>
+> Para la aplicación y sus versiones oficiales, visitá el repositorio original: https://github.com/maxlzyver/efootxi
+
+## Estado del proyecto
+
+Por ahora este repositorio conserva el contenido documental del proyecto original (en chino) tal como fue publicado. Las adaptaciones para Latinoamérica se irán documentando aquí.
+
+---
+
+## Contenido original (efootxi)
+
 # efootxi
 
 > **开发来源与修改许可**：efootxi 第一版基于 73@**7othree** 的版本开发，已取得修改许可；后续由 maxlzyver 持续修改、维护。
